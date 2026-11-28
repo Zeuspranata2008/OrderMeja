@@ -1,0 +1,7 @@
+<component name="ProjectRunConfigurationManager">
+  <configuration default="false" name="pelanggan" type="FlutterRunConfigurationType" factoryName="Flutter">
+    <option name="buildFlavor" value="pelanggan" />
+    <option name="filePath" value="$PROJECT_DIR$/lib/main_pelanggan.dart" />
+    <method v="2" />
+  </configuration>
+</component>
